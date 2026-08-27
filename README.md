@@ -1,16 +1,15 @@
-## Hi there 👋
+# Built by Skye
 
-<!--
-**builtbyskye/builtbyskye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical open-source tools for **AI agents**, **automation**, and **trustworthy software**.
 
-Here are some ideas to get you started:
+My focus is simple: useful projects, clear documentation, repeatable demos, and honest results.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+- Developer tools that make AI-agent workflows more useful and dependable
+- Experiments in automation, interoperability, and open protocols
+- Small ideas designed to grow into well-supported products
+
+## Current status
+
+🚧 My first public project is in development. Follow along to watch it take shape.
