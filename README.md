@@ -1,15 +1,23 @@
 # Built by Skye
 
-I build practical open-source tools for **AI agents**, **automation**, and **trustworthy software**.
+I curate and maintain practical open-source resources for choosing and using AI tools responsibly.
 
-My focus is simple: useful projects, clear documentation, repeatable demos, and honest results.
+My focus is simple: useful projects, clear documentation, primary sources, and honest evidence labels.
 
-## What I'm building
+## Featured project
 
-- Developer tools that make AI-agent workflows more useful and dependable
-- Experiments in automation, interoperability, and open protocols
-- Small ideas designed to grow into well-supported products
+### [Practical AI Tools Directory](https://github.com/builtbyskye/practical-ai-tools)
 
-## Current status
+A focused guide for choosing AI tools by **outcome, cost, privacy considerations, and reasons not to use them**.
 
-🚧 My first public project is in development. Follow along to watch it take shape.
+- 12 established tools in the launch edition
+- Official pricing and policy sources
+- Clear **source-reviewed**, **hands-on tested**, and **stale** labels
+- Reproducible test-card methodology
+- No affiliate links or paid placement
+
+[Explore the directory →](https://github.com/builtbyskye/practical-ai-tools)
+
+## Editorial approach
+
+I maintain resources as an editor, curator, tester, and project owner. Contributions, corrections, and evidence-backed testing are welcome.
